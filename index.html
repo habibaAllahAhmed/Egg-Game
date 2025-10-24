@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egg Game</title>
+    <meta name="author" content="habiba">
+    <meta name="description" content="Egg Game">
+    <link rel="shortcut icon" href="images/hen-right.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/plugins/all.min.css">
+    <link rel="stylesheet" href="css/plugins/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section id="Game">
+        <nav class="text-center fs-6 text-light fw-bold py-3"> Score : <span class="score">0</span> |
+            <span class="text-danger">Life Score</span> : <span id="LifeScore">5</span> |
+            Highest Score : <span id="HighestScore">0</span> |
+            Use Mouse To Control
+        </nav>
+
+        <div id="ChickenContainer">
+            <div class="chicken">
+                <i class="fa-solid fa-egg egg"></i>
+                <img src="images/hen-right.png" alt="" class="img-fluid">
+            </div>
+            <div class="chicken">
+                <i class="fa-solid fa-egg egg"></i>
+                <img src="images/hen-right.png" alt="" class="img-fluid">
+            </div>
+            <div class="chicken">
+                <i class="fa-solid fa-egg egg"></i>
+                <img src="images/hen-right.png" alt="" class="img-fluid">
+            </div>
+        </div>
+
+        <div id="Start" class="text-center text-light py-2">
+            <h3 class="fs-4">Start Game</h3>
+        </div>
+
+        <div id="Basket">
+            <img src="images/basket2.png" alt="" class="img-fluid">
+            <h5 class="score">0</h5>
+        </div>
+
+        <div id="BrokenEggContainer">
+            <div class="brokenEgg">
+                <img src="images/brokenEgg.png" alt="" class="img-fluid">
+            </div>
+            <div class="brokenEgg">
+                <img src="images/brokenEgg.png" alt="" class="img-fluid">
+            </div>
+            <div class="brokenEgg">
+                <img src="images/brokenEgg.png" alt="" class="img-fluid">
+            </div>
+        </div>
+
+        <footer>
+            <img src="images/Easter-Eggs.png" alt="" class="img-fluid">
+        </footer>
+
+    </section>
+
+    <script src="js/plugins/bootstrap.min.js"></script>
+    <script src="js/plugins/jQuery.js"></script>
+    <script src="js/plugins/functions.js"></script>
+    <script src="js/plugins/index.js"></script>
+</body>
+
+</html>
